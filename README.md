@@ -1,6 +1,6 @@
-# 🎓 LearnQuest AI Assistant (RAG + Lead Generation)
+# 🎓 MyCompany AI Assistant (RAG + Lead Generation)
 
-An enterprise-grade AI chatbot built for LearnQuest that combines **Retrieval-Augmented Generation (RAG)** for accurate customer support with an automated **Lead Generation** pipeline. 
+An enterprise-grade AI chatbot built for LearnQuest (Demo Company) that combines **Retrieval-Augmented Generation (RAG)** for accurate customer support with an automated **Lead Generation** pipeline. 
 
 Instead of relying on basic LLM knowledge, this bot grounds its answers in official company documentation. When it detects buying intent, it seamlessly pivots from Q&A to a conversational lead capture flow, saving prospects directly to a local database for the sales team.
 
@@ -24,9 +24,5 @@ Instead of relying on basic LLM knowledge, this bot grounds its answers in offic
 * `create_LQmemory_for_llm.py`: Offline ingestion script to chunk PDFs and build the FAISS vector index.
 * `connect_LQmemory_with_llm.py`: Core logic for connecting the vector store to the LLM.
 
-## ⚙️ Local Setup Instructions
-
-**1. Clone the repository:**
-```bash
-git clone [https://github.com/yourusername/LearnQuest-AI-Assistant.git](https://github.com/yourusername/LearnQuest-AI-Assistant.git)
-cd LearnQuest-AI-Assistant
+## Note:
+* Please create a venv file and add your own API Key inside it.
